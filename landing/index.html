@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scarlet March — RCMP-Inspired Dark VS Code Theme | joinrcmp.ca</title>
+  <meta name="description" content="Scarlet March is a free dark VS Code theme inspired by the RCMP dress uniform. Scarlet red, gold braid, midnight navy — available on Open VSX. By joinrcmp.ca.">
+  <meta name="author" content="iammrait">
+  <link rel="canonical" href="https://joinrcmp.ca/scarlet-march">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://joinrcmp.ca/scarlet-march">
+  <meta property="og:title" content="Scarlet March — RCMP Dark VS Code Theme">
+  <meta property="og:description" content="A free dark VS Code theme inspired by the iconic RCMP dress uniform. Scarlet serge red, gold braid, midnight navy. Install free on Open VSX.">
+  <meta property="og:image" content="https://joinrcmp.ca/og/scarlet-march.png">
+  <meta property="og:site_name" content="joinrcmp.ca">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scarlet March — RCMP Dark VS Code Theme">
+  <meta name="twitter:description" content="Free dark VS Code theme inspired by the RCMP dress uniform. Scarlet, gold, midnight navy. Install on Open VSX.">
+  <meta name="twitter:image" content="https://joinrcmp.ca/og/scarlet-march.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Scarlet March",
+    "description": "A dark VS Code theme inspired by the RCMP dress uniform — scarlet serge, gold braid, and midnight navy. Free on Open VSX.",
+    "url": "https://joinrcmp.ca/scarlet-march",
+    "downloadUrl": "https://open-vsx.org/extension/iammrait/scarlet-march",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Windows, macOS, Linux",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "iammrait",
+      "url": "https://joinrcmp.ca"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "joinrcmp.ca",
+      "url": "https://joinrcmp.ca"
+    },
+    "license": "https://opensource.org/licenses/MIT",
+    "codeRepository": "https://github.com/iammrait/scarlet-march",
+    "keywords": "RCMP VS Code theme, dark theme, scarlet march, Canadian developer theme, iammrait, joinrcmp.ca"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #111318;
+      --surface: #191C24;
+      --text: #F2EFE8;
+      --muted: #A09880;
+      --keyword: #C8290A;
+      --function: #C8960C;
+      --string: #2D8C3A;
+      --type: #5B8DD9;
+      --number: #D4A820;
+      --comment: #4A4A5E;
+      --border: #2A2E3A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--type); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 48px 0 32px; text-align: center; }
+    .logo { display: inline-flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+    .logo svg { width: 56px; height: 56px; }
+    .logo h1 { font-size: 2.5rem; font-weight: 800; letter-spacing: -1px; }
+    .tagline { color: var(--muted); font-size: 1.1rem; max-width: 520px; margin: 0 auto 24px; }
+    .cta { display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 0.95rem;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .btn:hover { transform: translateY(-1px); text-decoration: none; }
+    .btn-primary { background: var(--keyword); color: var(--text); }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .preview { margin: 48px 0; text-align: center; }
+    .preview img { max-width: 100%; border-radius: 12px; border: 1px solid var(--border); }
+    section { padding: 48px 0; }
+    section h2 { font-size: 1.5rem; font-weight: 700; margin-bottom: 16px; }
+    .palette { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    .swatch { display: flex; align-items: center; gap: 12px; padding: 12px; background: var(--surface); border-radius: 8px; border: 1px solid var(--border); }
+    .swatch-color { width: 32px; height: 32px; border-radius: 6px; flex-shrink: 0; }
+    .swatch-info { display: flex; flex-direction: column; }
+    .swatch-name { font-weight: 600; font-size: 0.9rem; }
+    .swatch-hex { font-family: monospace; font-size: 0.8rem; color: var(--muted); }
+    .install { background: var(--surface); border-radius: 12px; padding: 32px; border: 1px solid var(--border); }
+    .install ol { margin: 16px 0 0 20px; }
+    .install li { margin-bottom: 8px; }
+    footer { text-align: center; padding: 48px 0; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--border); margin-top: 48px; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <svg viewBox="0 0 128 128" width="56" height="56">
+          <defs>
+            <linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#191C24"/>
+              <stop offset="100%" stop-color="#111318"/>
+            </linearGradient>
+            <linearGradient id="lgold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#D4A820"/>
+              <stop offset="50%" stop-color="#C8960C"/>
+              <stop offset="100%" stop-color="#A07800"/>
+            </linearGradient>
+          </defs>
+          <rect width="128" height="128" rx="24" fill="url(#lbg)"/>
+          <path d="M 28 88 L 64 36 L 100 88" fill="none" stroke="url(#lgold)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 40 88 L 64 52 L 88 88" fill="none" stroke="#C8290A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="64" cy="92" r="5" fill="#C8290A"/>
+        </svg>
+        <h1>Scarlet March</h1>
+      </div>
+      <p class="tagline">A dark VS Code theme inspired by the iconic RCMP dress uniform — scarlet serge red, gold braid, midnight navy, and parade-asphalt black.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://open-vsx.org/extension/iammrait/scarlet-march">Install on Open VSX</a>
+        <a class="btn btn-secondary" href="https://github.com/iammrait/scarlet-march">View on GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="preview">
+    <div class="container">
+      <img src="assets/preview-full-ui.png" alt="Scarlet March VS Code theme preview showing editor, sidebar, terminal, and tabs with the RCMP-inspired color palette" width="1400" height="900">
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <h2>Color Palette</h2>
+      <p style="color: var(--muted); margin-bottom: 24px;">The palette is drawn directly from the RCMP full dress uniform.</p>
+      <div class="palette">
+        <div class="swatch"><div class="swatch-color" style="background:#111318"></div><div class="swatch-info"><span class="swatch-name">Background</span><span class="swatch-hex">#111318 — Parade asphalt</span></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#191C24"></div><div class="swatch-info"><span class="swatch-name">Surfaces</span><span class="swatch-hex">#191C24 — Dark serge</span></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#F2EFE8"></div><div class="swatch-info"><span class="swatch-name">Primary Text</span><span class="swatch-hex">#F2EFE8 — White spats</span></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#A09880"></div><div class="swatch-info"><span class="swatch-name">Muted Text</span><span class="swatch-hex">#A09880 — Weathered brass</span></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#C8290A"></div><div class="swatch-info"><span class="swatch-name">Keywords</span><span class="swatch-hex">#C8290A — Scarlet serge</span></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#C8960C"></div><div class="swatch-info"><span class="swatch-name">Functions</span><span class="swatch-hex">#C8960C — Gold braid</span></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#2D8C3A"></div><div class="swatch-info"><span class="swatch-name">Strings</span><span class="swatch-hex">#2D8C3A — Tartan green</span></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#5B8DD9"></div><div class="swatch-info"><span class="swatch-name">Types / Classes</span><span class="swatch-hex">#5B8DD9 — Clear sky</span></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#D4A820"></div><div class="swatch-info"><span class="swatch-name">Numbers</span><span class="swatch-hex">#D4A820 — Polished brass</span></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#4A4A5E"></div><div class="swatch-info"><span class="swatch-name">Comments</span><span class="swatch-hex">#4A4A5E — Shadow</span></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#FF4444"></div><div class="swatch-info"><span class="swatch-name">Errors</span><span class="swatch-hex">#FF4444 — Warning red</span></div></div>
+        <div class="swatch"><div class="swatch-color" style="background:#C8960C"></div><div class="swatch-info"><span class="swatch-name">Cursor</span><span class="swatch-hex">#C8960C — Gold braid</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Installation</h2>
+      <div class="install">
+        <p><strong>Option 1 — Open VSX (Recommended)</strong></p>
+        <ol>
+          <li>Open the Extensions panel in your editor (VS Code, Cursor, Google Antigravity, or any Open VSX-compatible editor)</li>
+          <li>Search for <strong>Scarlet March</strong> or <strong>iammrait</strong></li>
+          <li>Click Install</li>
+        </ol>
+        <p style="margin-top: 16px;"><strong>Option 2 — Manual VSIX</strong></p>
+        <p>Download the latest <code>.vsix</code> from <a href="https://github.com/iammrait/scarlet-march/releases">GitHub Releases</a>, then use <strong>Extensions: Install from VSIX…</strong> in your editor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Compatibility</h2>
+      <p style="color: var(--muted);">Works in all editors that support Open VSX:</p>
+      <ul style="margin: 12px 0 0 20px; color: var(--muted);">
+        <li>VS Code and VS Code forks</li>
+        <li>Cursor</li>
+        <li>Google Antigravity</li>
+        <li>Gitpod, Eclipse Theia, and other Open VSX editors</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>About</h2>
+      <p style="color: var(--muted);"><strong>Scarlet March</strong> is hosted and maintained by <a href="https://joinrcmp.ca">joinrcmp.ca</a> — a Canadian resource covering the Royal Canadian Mounted Police, from career information to culture and history.</p>
+      <p style="color: var(--muted); margin-top: 12px;">The theme is also part of the broader <a href="https://mrait.ca">open-source developer themes collection by iammrait</a>, alongside <strong>AitJoker</strong> and <strong>Spring Bloom in Vancouver</strong>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>MIT License — Made with pride by <a href="https://joinrcmp.ca">joinrcmp.ca</a></p>
+      <p style="margin-top: 8px;"><a href="https://github.com/iammrait/scarlet-march">GitHub</a> · <a href="https://open-vsx.org/extension/iammrait/scarlet-march">Open VSX</a> · <a href="https://mrait.ca">mrait.ca</a></p>
+    </div>
+  </footer>
+</body>
+</html>

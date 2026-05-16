@@ -1,0 +1,10 @@
+.vscode/**
+.vscode-test/**
+.git/**
+.github/**
+landing/**
+docs/**
+*.vsix
+build_theme.py
+extend_theme.py
+add_tokens.py

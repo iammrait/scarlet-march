@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="pebg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191C24"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <filter id="pecard" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#pebg)"/>
+  <g transform="translate(80, 60)" filter="url(#pecard)">
+    <rect width="1040" height="680" rx="12" fill="#111318" stroke="#2A2E3A" stroke-width="1"/>
+    <rect x="0" y="0" width="1040" height="36" rx="12" fill="#191C24"/>
+    <rect x="0" y="24" width="1040" height="12" fill="#191C24"/>
+    <circle cx="20" cy="18" r="6" fill="#C8290A"/>
+    <circle cx="36" cy="18" r="6" fill="#C8960C"/>
+    <circle cx="52" cy="18" r="6" fill="#2D8C3A"/>
+    <text x="72" y="22" font-family="system-ui, sans-serif" font-size="12" fill="#A09880">scarlet-march.ts</text>
+    <rect x="200" y="8" width="640" height="20" rx="4" fill="#111318"/>
+    <text x="520" y="22" font-family="system-ui, sans-serif" font-size="11" fill="#4A4A5E" text-anchor="middle">Scarlet March — themes/scarlet-march.ts</text>
+    <rect x="0" y="36" width="60" height="644" fill="#111318"/>
+    <text x="30" y="64" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">1</text>
+    <text x="30" y="88" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">2</text>
+    <text x="30" y="112" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">3</text>
+    <text x="30" y="136" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">4</text>
+    <text x="30" y="160" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">5</text>
+    <text x="30" y="184" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">6</text>
+    <text x="30" y="208" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">7</text>
+    <text x="30" y="232" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">8</text>
+    <text x="30" y="256" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">9</text>
+    <text x="30" y="280" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">10</text>
+    <text x="30" y="304" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">11</text>
+    <text x="30" y="328" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">12</text>
+    <text x="30" y="352" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">13</text>
+    <text x="30" y="376" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">14</text>
+    <text x="30" y="400" font-family="monospace" font-size="13" fill="#4A4A5E" text-anchor="end">15</text>
+    <text x="76" y="64" font-family="monospace" font-size="13" fill="#4A4A5E">// Scarlet March — RCMP-inspired dark theme</text>
+    <text x="76" y="88" font-family="monospace" font-size="13" fill="#C8290A">import</text>
+    <text x="124" y="88" font-family="monospace" font-size="13" fill="#F2EFE8"> { Theme } </text>
+    <text x="220" y="88" font-family="monospace" font-size="13" fill="#C8290A">from</text>
+    <text x="260" y="88" font-family="monospace" font-size="13" fill="#2D8C3A">'vscode'</text>
+    <text x="76" y="112" font-family="monospace" font-size="13" fill="#F2EFE8"/>
+    <text x="76" y="136" font-family="monospace" font-size="13" fill="#C8290A">const</text>
+    <text x="116" y="136" font-family="monospace" font-size="13" fill="#F2EFE8"> palette = {</text>
+    <text x="92" y="160" font-family="monospace" font-size="13" fill="#5B8DD9">background</text>
+    <text x="172" y="160" font-family="monospace" font-size="13" fill="#F2EFE8">: </text>
+    <text x="188" y="160" font-family="monospace" font-size="13" fill="#2D8C3A">'#111318'</text>
+    <text x="260" y="160" font-family="monospace" font-size="13" fill="#4A4A5E">, // parade asphalt</text>
+    <text x="92" y="184" font-family="monospace" font-size="13" fill="#5B8DD9">keywords</text>
+    <text x="164" y="184" font-family="monospace" font-size="13" fill="#F2EFE8">: </text>
+    <text x="180" y="184" font-family="monospace" font-size="13" fill="#2D8C3A">'#C8290A'</text>
+    <text x="252" y="184" font-family="monospace" font-size="13" fill="#4A4A5E">, // scarlet serge</text>
+    <text x="92" y="208" font-family="monospace" font-size="13" fill="#5B8DD9">functions</text>
+    <text x="164" y="208" font-family="monospace" font-size="13" fill="#F2EFE8">: </text>
+    <text x="180" y="208" font-family="monospace" font-size="13" fill="#2D8C3A">'#C8960C'</text>
+    <text x="252" y="208" font-family="monospace" font-size="13" fill="#4A4A5E">, // gold braid</text>
+    <text x="92" y="232" font-family="monospace" font-size="13" fill="#5B8DD9">strings</text>
+    <text x="148" y="232" font-family="monospace" font-size="13" fill="#F2EFE8">: </text>
+    <text x="164" y="232" font-family="monospace" font-size="13" fill="#2D8C3A">'#2D8C3A'</text>
+    <text x="236" y="232" font-family="monospace" font-size="13" fill="#4A4A5E">, // tartan green</text>
+    <text x="76" y="256" font-family="monospace" font-size="13" fill="#F2EFE8">}</text>
+    <text x="76" y="280" font-family="monospace" font-size="13" fill="#F2EFE8"/>
+    <text x="76" y="304" font-family="monospace" font-size="13" fill="#C8290A">export</text>
+    <text x="124" y="304" font-family="monospace" font-size="13" fill="#C8290A">function</text>
+    <text x="188" y="304" font-family="monospace" font-size="13" fill="#C8960C">buildTheme</text>
+    <text x="260" y="304" font-family="monospace" font-size="13" fill="#F2EFE8">(): </text>
+    <text x="292" y="304" font-family="monospace" font-size="13" fill="#5B8DD9">Theme</text>
+    <text x="324" y="304" font-family="monospace" font-size="13" fill="#F2EFE8"> {</text>
+    <text x="92" y="328" font-family="monospace" font-size="13" fill="#C8290A">return</text>
+    <text x="140" y="328" font-family="monospace" font-size="13" fill="#F2EFE8"> {</text>
+    <text x="108" y="352" font-family="monospace" font-size="13" fill="#5B8DD9">name</text>
+    <text x="140" y="352" font-family="monospace" font-size="13" fill="#F2EFE8">: </text>
+    <text x="156" y="352" font-family="monospace" font-size="13" fill="#2D8C3A">'Scarlet March'</text>
+    <text x="276" y="352" font-family="monospace" font-size="13" fill="#4A4A5E">,</text>
+    <text x="108" y="376" font-family="monospace" font-size="13" fill="#5B8DD9">type</text>
+    <text x="140" y="376" font-family="monospace" font-size="13" fill="#F2EFE8">: </text>
+    <text x="156" y="376" font-family="monospace" font-size="13" fill="#2D8C3A">'dark'</text>
+    <text x="204" y="376" font-family="monospace" font-size="13" fill="#4A4A5E">,</text>
+    <text x="108" y="400" font-family="monospace" font-size="13" fill="#5B8DD9">colors</text>
+    <text x="156" y="400" font-family="monospace" font-size="13" fill="#F2EFE8">: palette</text>
+    <text x="92" y="424" font-family="monospace" font-size="13" fill="#F2EFE8">}</text>
+    <text x="76" y="448" font-family="monospace" font-size="13" fill="#F2EFE8">}</text>
+  </g>
+</svg>

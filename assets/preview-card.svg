@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="pcbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191C24"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <linearGradient id="pcgold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4A820"/>
+      <stop offset="100%" stop-color="#C8960C"/>
+    </linearGradient>
+    <filter id="pcshadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="16" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#pcbg)"/>
+  <g transform="translate(60, 80)" filter="url(#pcshadow)">
+    <rect width="680" height="340" rx="16" fill="#111318" stroke="#2A2E3A" stroke-width="1"/>
+    <rect x="0" y="0" width="680" height="80" rx="16" fill="#191C24"/>
+    <rect x="0" y="64" width="680" height="16" fill="#191C24"/>
+    <g transform="translate(24, 20)">
+      <path d="M 0 32 L 24 0 L 48 32" fill="none" stroke="url(#pcgold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 8 32 L 24 12 L 40 32" fill="none" stroke="#C8290A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="24" cy="36" r="3" fill="#C8290A"/>
+    </g>
+    <text x="84" y="36" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#F2EFE8">Scarlet March</text>
+    <text x="84" y="58" font-family="system-ui, sans-serif" font-size="13" fill="#A09880">RCMP-Inspired Dark VS Code Theme</text>
+    <rect x="24" y="100" width="300" height="10" rx="3" fill="#C8290A"/>
+    <rect x="24" y="120" width="260" height="10" rx="3" fill="#C8960C"/>
+    <rect x="24" y="140" width="220" height="10" rx="3" fill="#2D8C3A"/>
+    <rect x="24" y="160" width="280" height="10" rx="3" fill="#5B8DD9"/>
+    <rect x="24" y="180" width="200" height="10" rx="3" fill="#D4A820"/>
+    <rect x="24" y="200" width="240" height="10" rx="3" fill="#F2EFE8"/>
+    <rect x="24" y="220" width="180" height="10" rx="3" fill="#4A4A5E"/>
+    <rect x="24" y="260" width="120" height="32" rx="6" fill="#C8290A"/>
+    <text x="84" y="282" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#F2EFE8" text-anchor="middle">Install</text>
+    <text x="160" y="282" font-family="system-ui, sans-serif" font-size="13" fill="#A09880">Free on Open VSX</text>
+    <rect x="560" y="100" width="100" height="100" rx="8" fill="#111318" stroke="#2A2E3A" stroke-width="1"/>
+    <rect x="572" y="112" width="30" height="8" rx="2" fill="#C8290A"/>
+    <rect x="572" y="128" width="50" height="8" rx="2" fill="#C8960C"/>
+    <rect x="572" y="144" width="40" height="8" rx="2" fill="#2D8C3A"/>
+    <rect x="572" y="160" width="45" height="8" rx="2" fill="#5B8DD9"/>
+    <rect x="572" y="176" width="35" height="8" rx="2" fill="#D4A820"/>
+  </g>
+</svg>

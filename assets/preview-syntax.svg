@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <defs>
+    <linearGradient id="psbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191C24"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <filter id="pscard" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="600" fill="url(#psbg)"/>
+  <text x="600" y="60" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#F2EFE8" text-anchor="middle">Syntax Highlighting Palette</text>
+  <text x="600" y="88" font-family="system-ui, sans-serif" font-size="14" fill="#A09880" text-anchor="middle">Scarlet March — RCMP-inspired color system</text>
+  <g transform="translate(80, 120)" filter="url(#pscard)">
+    <rect width="500" height="420" rx="12" fill="#111318" stroke="#2A2E3A" stroke-width="1"/>
+    <rect x="0" y="0" width="500" height="36" rx="12" fill="#191C24"/>
+    <rect x="0" y="24" width="500" height="12" fill="#191C24"/>
+    <circle cx="16" cy="18" r="5" fill="#C8290A"/>
+    <circle cx="30" cy="18" r="5" fill="#C8960C"/>
+    <circle cx="44" cy="18" r="5" fill="#2D8C3A"/>
+    <text x="64" y="22" font-family="system-ui, sans-serif" font-size="11" fill="#A09880">example.ts</text>
+    <text x="20" y="68" font-family="monospace" font-size="13" fill="#4A4A5E">// comment line</text>
+    <text x="20" y="96" font-family="monospace" font-size="13" fill="#C8290A">import</text>
+    <text x="68" y="96" font-family="monospace" font-size="13" fill="#F2EFE8"> { </text>
+    <text x="92" y="96" font-family="monospace" font-size="13" fill="#5B8DD9">Theme</text>
+    <text x="132" y="96" font-family="monospace" font-size="13" fill="#F2EFE8"> } </text>
+    <text x="156" y="96" font-family="monospace" font-size="13" fill="#C8290A">from</text>
+    <text x="188" y="96" font-family="monospace" font-size="13" fill="#2D8C3A">'vscode'</text>
+    <text x="20" y="124" font-family="monospace" font-size="13" fill="#C8290A">const</text>
+    <text x="60" y="124" font-family="monospace" font-size="13" fill="#F2EFE8"> x = </text>
+    <text x="96" y="124" font-family="monospace" font-size="13" fill="#D4A820">42</text>
+    <text x="20" y="152" font-family="monospace" font-size="13" fill="#C8290A">function</text>
+    <text x="76" y="152" font-family="monospace" font-size="13" fill="#C8960C">render</text>
+    <text x="120" y="152" font-family="monospace" font-size="13" fill="#F2EFE8">() {</text>
+    <text x="36" y="180" font-family="monospace" font-size="13" fill="#C8290A">return</text>
+    <text x="84" y="180" font-family="monospace" font-size="13" fill="#2D8C3A">"hello"</text>
+    <text x="20" y="208" font-family="monospace" font-size="13" fill="#F2EFE8">}</text>
+  </g>
+  <g transform="translate(620, 120)">
+    <rect x="0" y="0" width="500" height="56" rx="8" fill="#111318" stroke="#2A2E3A" stroke-width="1"/>
+    <rect x="16" y="16" width="24" height="24" rx="4" fill="#C8290A"/>
+    <text x="52" y="34" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2EFE8">Keywords</text>
+    <text x="380" y="34" font-family="monospace" font-size="13" fill="#C8290A">#C8290A</text>
+    <rect x="0" y="72" width="500" height="56" rx="8" fill="#111318" stroke="#2A2E3A" stroke-width="1"/>
+    <rect x="16" y="88" width="24" height="24" rx="4" fill="#C8960C"/>
+    <text x="52" y="106" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2EFE8">Functions</text>
+    <text x="380" y="106" font-family="monospace" font-size="13" fill="#C8960C">#C8960C</text>
+    <rect x="0" y="144" width="500" height="56" rx="8" fill="#111318" stroke="#2A2E3A" stroke-width="1"/>
+    <rect x="16" y="160" width="24" height="24" rx="4" fill="#2D8C3A"/>
+    <text x="52" y="178" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2EFE8">Strings</text>
+    <text x="380" y="178" font-family="monospace" font-size="13" fill="#2D8C3A">#2D8C3A</text>
+    <rect x="0" y="216" width="500" height="56" rx="8" fill="#111318" stroke="#2A2E3A" stroke-width="1"/>
+    <rect x="16" y="232" width="24" height="24" rx="4" fill="#5B8DD9"/>
+    <text x="52" y="250" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2EFE8">Types / Classes</text>
+    <text x="380" y="250" font-family="monospace" font-size="13" fill="#5B8DD9">#5B8DD9</text>
+    <rect x="0" y="288" width="500" height="56" rx="8" fill="#111318" stroke="#2A2E3A" stroke-width="1"/>
+    <rect x="16" y="304" width="24" height="24" rx="4" fill="#D4A820"/>
+    <text x="52" y="322" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2EFE8">Numbers / Constants</text>
+    <text x="380" y="322" font-family="monospace" font-size="13" fill="#D4A820">#D4A820</text>
+    <rect x="0" y="360" width="500" height="56" rx="8" fill="#111318" stroke="#2A2E3A" stroke-width="1"/>
+    <rect x="16" y="376" width="24" height="24" rx="4" fill="#4A4A5E"/>
+    <text x="52" y="394" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2EFE8">Comments</text>
+    <text x="380" y="394" font-family="monospace" font-size="13" fill="#4A4A5E">#4A4A5E</text>
+  </g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <defs>
+    <linearGradient id="pfbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191C24"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <filter id="pfcard" x="-3%" y="-3%" width="106%" height="106%">
+      <feDropShadow dx="0" dy="8" stdDeviation="20" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="900" fill="url(#pfbg)"/>
+  <g transform="translate(60, 40)" filter="url(#pfcard)">
+    <rect width="1280" height="820" rx="12" fill="#111318" stroke="#2A2E3A" stroke-width="1"/>
+    <rect x="0" y="0" width="1280" height="36" rx="12" fill="#191C24"/>
+    <rect x="0" y="24" width="1280" height="12" fill="#191C24"/>
+    <circle cx="16" cy="18" r="5" fill="#C8290A"/>
+    <circle cx="30" cy="18" r="5" fill="#C8960C"/>
+    <circle cx="44" cy="18" r="5" fill="#2D8C3A"/>
+    <rect x="340" y="8" width="600" height="20" rx="4" fill="#111318"/>
+    <text x="640" y="22" font-family="system-ui, sans-serif" font-size="11" fill="#4A4A5E" text-anchor="middle">Scarlet March — themes/scarlet-march.ts</text>
+    <rect x="0" y="36" width="48" height="784" fill="#111318"/>
+    <rect x="12" y="16" width="24" height="24" rx="4" fill="#C8290A"/>
+    <rect x="12" y="56" width="24" height="24" rx="4" fill="#4A4A5E"/>
+    <rect x="12" y="96" width="24" height="24" rx="4" fill="#4A4A5E"/>
+    <rect x="12" y="136" width="24" height="24" rx="4" fill="#4A4A5E"/>
+    <rect x="12" y="176" width="24" height="24" rx="4" fill="#4A4A5E"/>
+    <rect x="48" y="36" width="2" height="784" fill="#191C24"/>
+    <rect x="50" y="36" width="220" height="784" fill="#111318"/>
+    <text x="66" y="60" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#F2EFE8">EXPLORER</text>
+    <text x="66" y="88" font-family="system-ui, sans-serif" font-size="11" fill="#A09880">SCARLET MARCH</text>
+    <rect x="66" y="104" width="10" height="10" rx="2" fill="#5B8DD9"/>
+    <text x="82" y="112" font-family="system-ui, sans-serif" font-size="11" fill="#F2EFE8">package.json</text>
+    <rect x="66" y="128" width="10" height="10" rx="2" fill="#C8960C"/>
+    <text x="82" y="136" font-family="system-ui, sans-serif" font-size="11" fill="#F2EFE8">README.md</text>
+    <rect x="66" y="152" width="10" height="10" rx="2" fill="#2D8C3A"/>
+    <text x="82" y="160" font-family="system-ui, sans-serif" font-size="11" fill="#F2EFE8">LICENSE</text>
+    <rect x="82" y="176" width="10" height="10" rx="2" fill="#C8290A"/>
+    <text x="98" y="184" font-family="system-ui, sans-serif" font-size="11" fill="#F2EFE8">scarlet-march.json</text>
+    <rect x="270" y="36" width="1010" height="36" fill="#191C24"/>
+    <rect x="286" y="44" width="120" height="20" rx="4" fill="#111318"/>
+    <text x="296" y="58" font-family="system-ui, sans-serif" font-size="11" fill="#F2EFE8">scarlet-march.ts</text>
+    <rect x="286" y="64" width="120" height="3" fill="#C8960C"/>
+    <rect x="416" y="44" width="100" height="20" rx="4" fill="#191C24"/>
+    <text x="426" y="58" font-family="system-ui, sans-serif" font-size="11" fill="#A09880">package.json</text>
+    <rect x="270" y="72" width="2" height="748" fill="#191C24"/>
+    <rect x="272" y="72" width="1008" height="748" fill="#111318"/>
+    <text x="296" y="96" font-family="monospace" font-size="12" fill="#4A4A5E">// Scarlet March theme definition</text>
+    <text x="296" y="120" font-family="monospace" font-size="12" fill="#C8290A">export</text>
+    <text x="340" y="120" font-family="monospace" font-size="12" fill="#C8290A">const</text>
+    <text x="376" y="120" font-family="monospace" font-size="12" fill="#F2EFE8"> theme = {</text>
+    <text x="312" y="144" font-family="monospace" font-size="12" fill="#5B8DD9">name</text>
+    <text x="344" y="144" font-family="monospace" font-size="12" fill="#F2EFE8">: </text>
+    <text x="356" y="144" font-family="monospace" font-size="12" fill="#2D8C3A">'Scarlet March'</text>
+    <text x="464" y="144" font-family="monospace" font-size="12" fill="#4A4A5E">,</text>
+    <text x="312" y="168" font-family="monospace" font-size="12" fill="#5B8DD9">colors</text>
+    <text x="356" y="168" font-family="monospace" font-size="12" fill="#F2EFE8">: {</text>
+    <text x="328" y="192" font-family="monospace" font-size="12" fill="#5B8DD9">background</text>
+    <text x="404" y="192" font-family="monospace" font-size="12" fill="#F2EFE8">: </text>
+    <text x="416" y="192" font-family="monospace" font-size="12" fill="#2D8C3A">'#111318'</text>
+    <text x="484" y="192" font-family="monospace" font-size="12" fill="#4A4A5E">,</text>
+    <text x="328" y="216" font-family="monospace" font-size="12" fill="#5B8DD9">keywords</text>
+    <text x="396" y="216" font-family="monospace" font-size="12" fill="#F2EFE8">: </text>
+    <text x="408" y="216" font-family="monospace" font-size="12" fill="#2D8C3A">'#C8290A'</text>
+    <text x="476" y="216" font-family="monospace" font-size="12" fill="#4A4A5E">,</text>
+    <text x="328" y="240" font-family="monospace" font-size="12" fill="#5B8DD9">functions</text>
+    <text x="396" y="240" font-family="monospace" font-size="12" fill="#F2EFE8">: </text>
+    <text x="408" y="240" font-family="monospace" font-size="12" fill="#2D8C3A">'#C8960C'</text>
+    <text x="312" y="264" font-family="monospace" font-size="12" fill="#F2EFE8">}</text>
+    <text x="296" y="288" font-family="monospace" font-size="12" fill="#F2EFE8">}</text>
+    <rect x="270" y="600" width="1010" height="220" fill="#111318"/>
+    <rect x="270" y="600" width="1010" height="2" fill="#191C24"/>
+    <text x="286" y="624" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#A09880">TERMINAL</text>
+    <text x="286" y="652" font-family="monospace" font-size="12" fill="#C8960C">$</text>
+    <text x="300" y="652" font-family="monospace" font-size="12" fill="#F2EFE8"> npm run build</text>
+    <text x="286" y="676" font-family="monospace" font-size="12" fill="#2D8C3A">Build complete in 1.2s</text>
+    <text x="286" y="712" font-family="monospace" font-size="12" fill="#C8960C">$</text>
+    <text x="300" y="712" font-family="monospace" font-size="12" fill="#F2EFE8"> _</text>
+    <rect x="300" y="700" width="8" height="14" fill="#C8960C"/>
+    <rect x="0" y="784" width="1280" height="36" fill="#191C24"/>
+    <text x="16" y="806" font-family="system-ui, sans-serif" font-size="11" fill="#A09880">main*</text>
+    <text x="80" y="806" font-family="system-ui, sans-serif" font-size="11" fill="#A09880">0 errors, 0 warnings</text>
+    <text x="1160" y="806" font-family="system-ui, sans-serif" font-size="11" fill="#A09880">UTF-8</text>
+    <text x="1210" y="806" font-family="system-ui, sans-serif" font-size="11" fill="#A09880">TypeScript</text>
+  </g>
+</svg>

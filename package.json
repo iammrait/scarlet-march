@@ -1,0 +1,56 @@
+{
+  "name": "scarlet-march",
+  "displayName": "Scarlet March",
+  "description": "A dark VS Code theme inspired by the RCMP dress uniform — scarlet serge, gold braid, and midnight navy. Free on Open VSX.",
+  "version": "1.0.0",
+  "publisher": "iammrait",
+  "license": "MIT",
+  "author": {
+    "name": "iammrait",
+    "url": "https://joinrcmp.ca"
+  },
+  "homepage": "https://joinrcmp.ca/scarlet-march",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iammrait/scarlet-march"
+  },
+  "bugs": {
+    "url": "https://github.com/iammrait/scarlet-march/issues"
+  },
+  "keywords": [
+    "rcmp",
+    "rcmp theme",
+    "dark theme",
+    "scarlet",
+    "gold",
+    "canadian",
+    "ceremonial",
+    "military",
+    "vs code dark theme",
+    "open-vsx theme",
+    "iammrait",
+    "joinrcmp.ca"
+  ],
+  "categories": ["Themes"],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#111318",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "scripts": {
+    "package": "vsce package --no-dependencies",
+    "export:icons": "npx @resvg/resvg-js-cli --fit-width 128 assets/icon.svg icon.png"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Scarlet March",
+        "uiTheme": "vs-dark",
+        "path": "./themes/scarlet-march.json"
+      }
+    ]
+  }
+}
