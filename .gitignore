@@ -1,4 +1,6 @@
 *.vsix
+.vercel
+landing/.vercel
 .DS_Store
 Thumbs.db
 node_modules/
